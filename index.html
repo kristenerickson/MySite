@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kristen - Designer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="pages/portfolio.html">Portfolio</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Kristen</h1>
+            <p class="subtitle">Creating beautiful, intuitive designs that inspire and engage</p>
+            <div class="hero-cta">
+                <a href="pages/portfolio.html" class="btn btn-primary">View My Work</a>
+                <a href="pages/contact.html" class="btn btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-banner">
+            <img src="images/golden-retriever-banner.svg" alt="Golden Retriever" class="banner-image">
+        </div>
+    </section>
+
+    <!-- Featured Work Section -->
+    <section id="featured">
+        <h2>Featured Work</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">UI/UX Design</div>
+                <div class="portfolio-item-content">
+                    <h3>Mobile App Interface</h3>
+                    <p>A clean and intuitive interface for a productivity app, focusing on user experience and accessibility.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Branding</div>
+                <div class="portfolio-item-content">
+                    <h3>Brand Identity</h3>
+                    <p>Complete brand identity including logo design, color palette, and visual guidelines for a startup.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Web Design</div>
+                <div class="portfolio-item-content">
+                    <h3>Website Redesign</h3>
+                    <p>Modern website redesign that increased engagement and improved conversion rates by 40%.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Golden Retrievers Section -->
+    <section id="golden-retrievers" class="golden-section">
+        <h2>My Golden Retrievers</h2>
+        <p class="section-subtitle">When I'm not designing, you'll find me with my beloved golden retrievers</p>
+        <div class="retriever-grid">
+            <div class="retriever-card">
+                <div class="retriever-image">🐕‍🦺</div>
+                <h3>Max</h3>
+                <p>The adventurous one who loves hiking and exploring. Max inspires my designs with his boundless energy and enthusiasm.</p>
+            </div>
+            <div class="retriever-card">
+                <div class="retriever-image">🐕‍🦺</div>
+                <h3>Luna</h3>
+                <p>Sweet and calm, Luna is my creative companion during late design sessions. Her gentle presence keeps me grounded.</p>
+            </div>
+            <div class="retriever-card">
+                <div class="retriever-image">🐕‍🦺</div>
+                <h3>Cooper</h3>
+                <p>The playful goofball who reminds me to never take life too seriously. Cooper brings joy and spontaneity to my days.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Kristen. All rights reserved.</p>
+        <p>Crafted with passion for design</p>
+    </footer>
+
+    <script>
+        // Active navigation link highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentLocation = location.pathname;
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === currentLocation || 
+                    (currentLocation === '/' && link.getAttribute('href') === 'index.html')) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

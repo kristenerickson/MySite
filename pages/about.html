@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Kristen</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Hello! I'm Kristen</h3>
+                <p>I'm a passionate designer with over 8 years of experience creating beautiful, functional designs that solve real problems. My journey in design began with a simple fascination with how things look and work, which has evolved into a career dedicated to crafting exceptional user experiences.</p>
+                
+                <p>I specialize in user interface design, branding, and web design. My approach is user-centered, data-driven, and always grounded in the latest design trends and best practices.</p>
+                
+                <p>When I'm not designing, you can find me exploring new design tools, attending design conferences, or mentoring aspiring designers in the community.</p>
+
+                <div class="skills">
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Branding</span>
+                    <span class="skill-tag">Web Design</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Adobe Suite</span>
+                    <span class="skill-tag">Prototyping</span>
+                    <span class="skill-tag">User Research</span>
+                    <span class="skill-tag">Wireframing</span>
+                </div>
+            </div>
+            <div class="about-image">Designer & Creative Thinker</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Kristen. All rights reserved.</p>
+        <p>Crafted with passion for design</p>
+    </footer>
+
+    <script>
+        // Active navigation link highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === 'about.html') {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

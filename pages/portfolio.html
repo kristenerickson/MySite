@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Kristen</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="portfolio.html" class="active">Portfolio</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2>My Portfolio</h2>
+        <div class="portfolio-grid">
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">UI/UX Design</div>
+                <div class="portfolio-item-content">
+                    <h3>Mobile App Interface</h3>
+                    <p>A clean and intuitive interface for a productivity app. Focused on minimalism and user experience.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Branding</div>
+                <div class="portfolio-item-content">
+                    <h3>Brand Identity System</h3>
+                    <p>Complete brand identity including logo design, color palette, typography, and visual guidelines.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Web Design</div>
+                <div class="portfolio-item-content">
+                    <h3>E-commerce Website</h3>
+                    <p>Modern e-commerce site redesign that improved UX and increased conversion rates significantly.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Packaging Design</div>
+                <div class="portfolio-item-content">
+                    <h3>Product Packaging</h3>
+                    <p>Sustainable packaging design for a luxury beauty brand that stands out on retail shelves.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Digital Marketing</div>
+                <div class="portfolio-item-content">
+                    <h3>Social Media Campaign</h3>
+                    <p>Comprehensive social media design system and campaign materials for a tech startup.</p>
+                </div>
+            </div>
+            <div class="portfolio-item">
+                <div class="portfolio-item-image">Illustration</div>
+                <div class="portfolio-item-content">
+                    <h3>Custom Illustrations</h3>
+                    <p>A series of custom illustrations used across multiple projects and marketing materials.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Kristen. All rights reserved.</p>
+        <p>Crafted with passion for design</p>
+    </footer>
+
+    <script>
+        // Active navigation link highlighting
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                if (link.getAttribute('href') === 'portfolio.html') {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
