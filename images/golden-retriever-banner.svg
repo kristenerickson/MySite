@@ -15,7 +15,7 @@
   </defs>
   
   <!-- Background -->
-  <rect width="800" height="400" fill="url(#skyGradient)"/>
+  <rect width="800" height="400" fill="transparent"/>
   
   <!-- Geometric shapes in background -->
   <circle cx="100" cy="80" r="50" fill="rgba(168,85,247,0.1)"/>
